@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <title>Insta-Market | Buy & Sell Accounts</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50">
+    <nav class="bg-white shadow-md p-4 flex justify-between items-center px-10">
+        <h1 class="text-2xl font-bold text-indigo-600 italic">InstaShop</h1>
+        <button onclick="document.getElementById('sellForm').scrollIntoView()" class="bg-indigo-600 text-white px-6 py-2 rounded-lg font-semibold hover:bg-indigo-700">ID Bechein</button>
+    </nav>
+
+    <div class="text-center py-16 bg-gradient-to-r from-indigo-500 to-purple-600 text-white">
+        <h2 class="text-4xl font-bold">Safe Instagram Account Marketplace</h2>
+        <p class="mt-2 opacity-90">Verified IDs kharidein aur bechein aasani se.</p>
+    </div>
+
+    <div class="max-w-6xl mx-auto p-8">
+        <h3 class="text-2xl font-bold mb-6 text-gray-800">Latest Accounts</h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-white p-5 rounded-2xl shadow-sm border border-gray-100 hover:shadow-xl transition">
+                <div class="bg-gray-200 h-40 rounded-xl mb-4 flex items-center justify-center font-bold text-gray-400 italic">Screenshot</div>
+                <h4 class="text-xl font-bold text-gray-800">@FitnessWarrior</h4>
+                <p class="text-indigo-500 font-medium">45,000 Followers</p>
+                <div class="mt-4 flex justify-between items-center border-t pt-4">
+                    <span class="text-2xl font-bold text-green-600">₹12,000</span>
+                    <button class="bg-black text-white px-4 py-2 rounded-lg text-sm">Abhi Kharidein</button>
+                </div>
+            </div>
+            </div>
+    </div>
+
+    <section id="sellForm" class="bg-white max-w-2xl mx-auto my-10 p-10 rounded-3xl shadow-lg border border-gray-200">
+        <h3 class="text-2xl font-bold mb-5 text-center">Apni ID List Karein</h3>
+        <form class="space-y-4">
+            <input type="text" placeholder="Instagram Username (@handle)" class="w-full p-3 border rounded-lg focus:outline-indigo-500">
+            <input type="number" placeholder="Followers Count" class="w-full p-3 border rounded-lg focus:outline-indigo-500">
+            <input type="number" placeholder="Price (₹)" class="w-full p-3 border rounded-lg focus:outline-indigo-500">
+            <button type="submit" class="w-full bg-green-500 text-white p-3 rounded-lg font-bold hover:bg-green-600 uppercase transition">List My Account</button>
+        </form>
+    </section>
+
+    <footer class="text-center py-10 text-gray-500 border-t">
+        © 2026 InstaMarket India | Trusted & Verified
+    </footer>
+</body>
+</html>
